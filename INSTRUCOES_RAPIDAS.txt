@@ -1,0 +1,55 @@
+╔═══════════════════════════════════════════════════════════════╗
+║        FILE WATCHER UPLOADER TVI - INSTRUÇÕES RÁPIDAS         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+COMPILAR EXECUTÁVEL:
+   → Duplo-clique em: build.bat
+   → Aguarda compilação (2-3 minutos)
+   → Executável criado em: dist\FileWatcherUploader_TVI.exe
+
+EXECUTAR APLICAÇÃO:
+   → Duplo-clique em: FileWatcherUploader_TVI.exe (ou watch_uploader.py)
+   → Interface abre automaticamente
+
+
+CONFIGURAÇÕES IMPORTANTES:
+
+   Pasta Monitorizada:
+      → Default: C:\Watched
+      → Altera conforme necessário
+
+   Ficheiros mínimos por batch:
+      → 1 = Envia logo que há 1 ficheiro
+      → 2 = Aguarda 2 ficheiros (default)
+      → 5 = Aguarda 5 ficheiros
+      → etc.
+
+   Intervalo de verificação:
+      → 5 segundos = Verifica pasta de 5 em 5 segundos (default)
+      → Ajusta conforme carga de trabalho
+
+   Tentativas máximas:
+      → 5 tentativas = Se falhar, tenta 5x (default)
+
+   Intervalo entre tentativas:
+      → 30 segundos = Aguarda 30s entre tentativas (default)
+
+CONFIGURAR FTP (após testar):
+   1. Desativa "Modo de Teste"
+   2. Preenche:
+      - Servidor (ex: ftp.tvi.pt)
+      - Porta (normalmente 21)
+      - Utilizador
+      - Password
+      - Caminho remoto (ex: /uploads)
+   3. ✓ Marca "Usar SSL/TLS" se necessário
+   4. Clica "Guardar Configuração"
+   5. Clica "Iniciar Serviço"
+
+VERIFICAR LOGS:
+   → Abrir: %APPDATA%\FileWatcherUploader\app.log
+   → Ou digita na barra do Explorer: %APPDATA%\FileWatcherUploader
+
+INICIO AUTOMÁTICO:
+   → ✓ Marca "Iniciar automaticamente com o Windows"
+   → Aplicação inicia ao ligar PC

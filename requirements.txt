@@ -1,0 +1,19 @@
+# Python dependencies for File Watcher Uploader TVI
+# Install with: pip install -r requirements.txt
+
+# PyInstaller for creating standalone executable
+pyinstaller>=6.0.0
+
+# Pillow for loading TVI logo image
+Pillow>=10.0.0
+
+# pystray for system tray icon
+pystray>=0.19.0
+
+# Other dependencies use Python standard library:
+# - tkinter (GUI - included with Python)
+# - ftplib (FTP - included with Python)
+# - zipfile (ZIP compression - included with Python)
+# - hashlib (SHA256 checksums - included with Python)
+# - threading (Background processing - included with Python)
+# - pathlib (File operations - included with Python)
